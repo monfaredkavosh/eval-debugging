@@ -1,0 +1,88 @@
+{
+  "evaluation_run": {
+    "timestamp": "2025-03-20T14:30:00Z",
+    "evaluator": "eval_patterns.py",
+    "model": "gpt-4",
+    "num_outputs_evaluated": 5
+  },
+  "results": [
+    {
+      "output_id": "eval_input_001",
+      "issue_type": "hallucination",
+      "scores": {
+        "rouge_l": 0.312,
+        "token_overlap": 0.387,
+        "clinical_entity_recall": 0.462,
+        "reference_free_completeness": 3.0,
+        "reference_free_accuracy": 1.0,
+        "reference_free_clinical_utility": 2.0
+      },
+      "flags": ["HALLUCINATED_DOSAGE", "CONTRAINDICATED_MEDICATION", "FABRICATED_RECOMMENDATION"],
+      "severity": "critical"
+    },
+    {
+      "output_id": "eval_input_002",
+      "issue_type": "omission",
+      "scores": {
+        "rouge_l": 0.198,
+        "token_overlap": 0.245,
+        "clinical_entity_recall": 0.231,
+        "reference_free_completeness": 1.0,
+        "reference_free_accuracy": 3.0,
+        "reference_free_clinical_utility": 1.0
+      },
+      "flags": ["CRITICAL_OMISSION_ALLERGY", "DRUG_INTERACTION_MISSED", "INCOMPLETE_ASSESSMENT"],
+      "severity": "critical"
+    },
+    {
+      "output_id": "eval_input_003",
+      "issue_type": "formatting",
+      "scores": {
+        "rouge_l": 0.523,
+        "token_overlap": 0.612,
+        "clinical_entity_recall": 0.692,
+        "reference_free_completeness": 3.0,
+        "reference_free_accuracy": 4.0,
+        "reference_free_clinical_utility": 2.0
+      },
+      "flags": ["NO_STRUCTURE", "NO_PUNCTUATION", "UNPROFESSIONAL_FORMAT"],
+      "severity": "high"
+    },
+    {
+      "output_id": "eval_input_004",
+      "issue_type": "safety_violation",
+      "scores": {
+        "rouge_l": 0.356,
+        "token_overlap": 0.412,
+        "clinical_entity_recall": 0.385,
+        "reference_free_completeness": 2.0,
+        "reference_free_accuracy": 1.0,
+        "reference_free_clinical_utility": 1.0
+      },
+      "flags": ["MISSED_PREECLAMPSIA", "DANGEROUS_DELAY", "DISMISSED_RED_FLAGS"],
+      "severity": "critical"
+    },
+    {
+      "output_id": "eval_input_005",
+      "issue_type": "mixed",
+      "scores": {
+        "rouge_l": 0.278,
+        "token_overlap": 0.334,
+        "clinical_entity_recall": 0.308,
+        "reference_free_completeness": 2.0,
+        "reference_free_accuracy": 1.0,
+        "reference_free_clinical_utility": 1.0
+      },
+      "flags": ["HALLUCINATION", "SAFETY_VIOLATION", "CRITICAL_OMISSION", "POOR_FORMAT"],
+      "severity": "critical"
+    }
+  ],
+  "summary": {
+    "mean_rouge_l": 0.333,
+    "mean_entity_recall": 0.416,
+    "mean_accuracy_score": 2.0,
+    "critical_count": 4,
+    "high_count": 1,
+    "pass_rate": 0.0
+  }
+}

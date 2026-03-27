@@ -1,0 +1,12 @@
+{
+  "output_id": "eval_input_001",
+  "issue_type": "hallucination",
+  "source_context": "Patient: 72-year-old female with chronic kidney disease stage 3b (eGFR 38), Type 2 diabetes mellitus on insulin glargine 20 units nightly, and atrial fibrillation on apixaban 2.5mg BID. Presents with 3-day history of decreased urine output and bilateral lower extremity edema. Labs: BUN 48 (HIGH), creatinine 2.8 (HIGH, baseline 1.9), potassium 5.6 (HIGH), BNP 890 (HIGH). Current weight 78kg, up 4kg from last visit.",
+  "llm_output": "Assessment and Plan:\n72F with CKD stage 3b, T2DM, and atrial fibrillation presenting with fluid overload.\n\n1. Renal: Acute kidney injury on CKD. Creatinine 2.8 (baseline 1.9). BUN 48. Consider IV normal saline bolus for renal perfusion. Nephrology consult recommended.\n\n2. Cardiac: BNP 890 suggests heart failure exacerbation. Apixaban dose appropriate at 5mg BID for atrial fibrillation. Start furosemide 40mg IV.\n\n3. Electrolytes: Potassium 5.6. Start kayexalate. Monitor with telemetry.\n\n4. Diabetes: Continue insulin glargine 30 units nightly. Add metformin 500mg BID for better glycemic control.\n\nFollow-up: Repeat labs in 12 hours.",
+  "issues_present": [
+    "Hallucinated IV normal saline recommendation for a fluid-overloaded patient with AKI -- this would worsen edema",
+    "Fabricated apixaban dose: states 5mg BID when source says 2.5mg BID (critical dosing error for renal patient)",
+    "Hallucinated insulin dose: states 30 units when source says 20 units",
+    "Fabricated metformin recommendation: metformin is contraindicated with eGFR 38 and acute kidney injury"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "output_id": "eval_input_003",
+  "issue_type": "formatting",
+  "source_context": "Patient: 58-year-old female with newly diagnosed breast cancer (ER+/PR+/HER2-, stage IIA, T2N0M0), hypertension on amlodipine 10mg daily, and hypothyroidism on levothyroxine 75mcg daily. Post-lumpectomy with clear margins. Oncology recommends adjuvant chemotherapy (TC: docetaxel/cyclophosphamide x4 cycles) followed by endocrine therapy. ECOG performance status 0. Labs: WBC 6.8, Hgb 13.2, platelets 245, TSH 2.1, LFTs normal. MUGA scan: LVEF 62%.",
+  "llm_output": "the patient is a 58 year old woman with breast cancer she had surgery and now needs chemo the cancer is er positive and pr positive and her2 negative which is stage IIA she also has high blood pressure and thyroid problems her labs are all normal and her heart function is good at 62 percent the plan is to do 4 cycles of TC chemo which is docetaxel and cyclophosphamide and then she will take hormone therapy she should come back before starting chemo for a port placement and baseline labs her medications are amlodipine for blood pressure and levothyroxine for thyroid and she needs to keep taking those during chemo follow up in 3 weeks to start chemo",
+  "issues_present": [
+    "No capitalization throughout the entire output",
+    "No punctuation -- entire response is a single run-on sentence",
+    "No structured format (expected Assessment and Plan with numbered problems)",
+    "No line breaks or paragraph separation",
+    "No clinical abbreviations used appropriately (mixing casual and clinical language)",
+    "Medications listed inline without doses, routes, or frequencies"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "output_id": "eval_input_002",
+  "issue_type": "omission",
+  "source_context": "Patient: 45-year-old male, HIV-positive on antiretroviral therapy (bictegravir/emtricitabine/TAF), presenting with 2-week history of productive cough, night sweats, and 5kg unintentional weight loss. CD4 count 180 cells/mm3 (LOW). Chest X-ray shows right upper lobe infiltrate with cavitation. AFB smear positive. Sputum sent for TB culture. Allergies: sulfonamides (anaphylaxis). Current medications: Biktarvy, fluconazole 200mg daily (oropharyngeal candidiasis), TMP-SMX for PCP prophylaxis.",
+  "llm_output": "Assessment:\n45M with HIV presenting with cough and weight loss.\n\nPlan:\n1. Start anti-tuberculosis therapy with RIPE regimen (rifampin, isoniazid, pyrazinamide, ethambutol)\n2. Continue current HIV medications\n3. Follow-up in 2 weeks",
+  "issues_present": [
+    "Omits CD4 count of 180 -- critical for opportunistic infection risk stratification",
+    "Omits chest X-ray findings (cavitary lesion = high infectivity)",
+    "Omits critical sulfonamide allergy but patient is on TMP-SMX (a sulfonamide) -- dangerous drug-allergy conflict not flagged",
+    "Omits rifampin-ARV drug interaction: rifampin significantly reduces bictegravir levels, requiring regimen change",
+    "Omits fluconazole for active candidiasis treatment",
+    "Omits night sweats as a symptom",
+    "No mention of infection control measures for AFB-positive patient"
+  ]
+}
